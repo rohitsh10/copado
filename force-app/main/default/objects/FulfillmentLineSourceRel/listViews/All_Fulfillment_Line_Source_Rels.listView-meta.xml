@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_Fulfillment_Line_Source_Rels</fullName>
+    <columns>Name</columns>
+    <columns>FulfilmentOrderLine</columns>
+    <columns>SourceLineItem</columns>
+    <columns>SourceType</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Fulfillment Line Source Rels</label>
+</ListView>
